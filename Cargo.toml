@@ -7,7 +7,7 @@ edition = "2021"
 crate-type = ["cdylib"]
 
 [dependencies]
-sqlite-loadable = "0.0.5"
+sqlite-loadable = "0.0.6-alpha.6"
 kube = { version = "4.2", features = ["runtime", "derive"] }
 k8s-openapi = { version = "0.28", features = ["v1_36"] }
 tokio = { version = "1.35", features = ["rt"] }
