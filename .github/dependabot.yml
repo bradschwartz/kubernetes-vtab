@@ -4,3 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    groups:
+      # kube pins a specific k8s-openapi minor version, so they must be bumped
+      # together or the build ends up with two incompatible copies of k8s-openapi.
+      kubernetes:
+        patterns:
+          - "kube"
+          - "k8s-openapi"
