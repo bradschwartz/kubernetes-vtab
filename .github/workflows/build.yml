@@ -9,6 +9,9 @@ on:
 env:
   CARGO_TERM_COLOR: always
   K8S_OPENAPI_ENABLED_VERSION: "1.36"
+  # sqlite3ext-sys uses bindgen 0.60, which generates broken bindings with
+  # libclang 22 (the newest clang on ubuntu-26.04 runners, picked by default).
+  LIBCLANG_PATH: /usr/lib/llvm-21/lib
 
 jobs:
   build:
